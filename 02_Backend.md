@@ -25,16 +25,26 @@ source bin/activate
 pip install django
 django-admin startproject samjTBC
 cd samjTBC
-django-admin startproject samjTBC
 ```
 
-python3 manage.py createsuperuser
-python3 manage.py migrate
-python3 manage.py createsuperuser
+#### Create superuser
 
-- username
-- email
-- pwd
+```bash
+#is used to apply database migrations.
+# Migrations are a way of propagating changes you make to your Django models
+# (adding a field, deleting a model, etc.) into your database schema.
+python3 manage.py migrate
+# A superuser is a special user with all permissions, typically used for administrative purposes.
+python3 manage.py createsuperuser
+    - username
+    - email (optiona)
+    - pwd
+```
+
+#### Test Django and the superuser
+
+- Log in to:
+  - `http://127.0.0.1:<Port>/admin/login`
 
 ### Virualenv Setup with preinstalled packages in requirements.txt
 
