@@ -1,0 +1,1 @@
+©2024 SAMJ - Sergiu Iordanescu | Andreas Drozd | Markus Schwertberger | Jonathan Knapp
