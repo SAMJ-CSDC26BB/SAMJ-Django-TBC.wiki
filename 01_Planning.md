@@ -2,4 +2,4 @@
 
 ## Concepts
 
-![alt text](resources/first_concept.png)
+![alt text](resources/01_Planning/first_concept.png)
