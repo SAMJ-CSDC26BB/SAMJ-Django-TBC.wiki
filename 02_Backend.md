@@ -90,11 +90,19 @@ python3 manage.py createsuperuser
 
    - For Windows
 
-     ```bash
-     source env/bin/activate.ps1
+     ```powershell
+     .\env\bin\Activate.ps1
      ```
 
 6. To install the requirements in the current environment
+
+   - Mac/Linux
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+   - Windows
 
    ```bash
    pip install -r requirements.txt
@@ -102,9 +110,21 @@ python3 manage.py createsuperuser
 
 ## Troubelshooting
 
+### Break Lines CRF vs LF
+
 Please set this command in your global git configuration to not cause problems with CRF or LF Line Break types.
 See: [Difference between CR+LF, LF, and CR line break types](https://stackoverflow.com/questions/1552749/difference-between-cr-lf-lf-and-cr-line-break-types)
 
 ```bash
 git config --global core.autocrlf true
+```
+
+### Path
+
+Set the Path for python or pip
+
+Windows
+
+```bash
+   setx PATH "%PATH%; <PATH>" #e.g C: \Users\si|PycharmProjects|SAMJ-Django-TBC\env|Scripts
 ```
