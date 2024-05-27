@@ -1,6 +1,6 @@
 # Planning
 
-## What awre we doing for SAMJ?
+## What are we doing for SAMJ?
 
 ### Whole System
 
