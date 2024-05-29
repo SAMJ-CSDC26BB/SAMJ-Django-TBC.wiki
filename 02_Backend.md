@@ -79,7 +79,11 @@ python3 manage.py createsuperuser
    ```bash
    python -m virtualenv env
    ```
+4.1 If this doesn't work try:
 
+   ```bash
+   python -m venv env
+   ```
 5. To enter the virtual environment
 
    - For Mac/Linux
