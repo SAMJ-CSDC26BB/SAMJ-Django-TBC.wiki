@@ -1,9 +1,9 @@
 # Frontend
 ## Frontend Technologies
 Our project utilizes a combination of web technologies to ensure a responsive, user-friendly, and efficient user interface. Below is a brief overview of the technologies we have implemented:
-* **HTML **- used to structure the content on our web pages. It provides the basic framework that supports all other elements on the page, such as text, images, and links.
-* **CSS **- used to control the presentation and layout of our web pages. By using CSS, we can ensure a consistent look and feel across all pages, enhance user experience, and improve the visual appeal of our website.
-* **JavaScript **- is a powerful scripting language that allows us to create dynamic and interactive web applications. It is used to handle events, manipulate the DOM (Document Object Model), and communicate with the server to fetch or send data without reloading the page.
+* **HTML**- used to structure the content on our web pages. It provides the basic framework that supports all other elements on the page, such as text, images, and links.
+* **CSS**- used to control the presentation and layout of our web pages. By using CSS, we can ensure a consistent look and feel across all pages, enhance user experience, and improve the visual appeal of our website.
+* **JavaScript**- is a powerful scripting language that allows us to create dynamic and interactive web applications. It is used to handle events, manipulate the DOM (Document Object Model), and communicate with the server to fetch or send data without reloading the page.
 * **Bootstrap**
 ### Bootstrap
 Is a popular open-source front-end framework that enables us to quickly design and customize responsive mobile-first sites. By leveraging its pre-built components and responsive grid system, we can streamline the development process and ensure our application is accessible on various devices and screen sizes.
