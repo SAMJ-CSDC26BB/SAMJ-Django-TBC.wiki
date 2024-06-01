@@ -6,7 +6,7 @@ Our project utilizes a combination of web technologies to ensure a responsive, u
 * **JavaScript**- is a powerful scripting language that allows us to create dynamic and interactive web applications. It is used to handle events, manipulate the DOM (Document Object Model), and communicate with the server to fetch or send data without reloading the page.
 * **Bootstrap**
 ### Bootstrap
-Is a popular open-source front-end framework that enables us to quickly design and customize responsive mobile-first sites. By leveraging its pre-built components and responsive grid system, we can streamline the development process and ensure our application is accessible on various devices and screen sizes.
+Bootstrap is a popular open-source front-end framework that enables us to quickly design and customize responsive mobile-first sites. By leveraging its pre-built components and responsive grid system, we can streamline the development process and ensure our application is accessible on various devices and screen sizes.
 There are several methods for integrating Bootstrap into our project. One of them is to install it via npm. This method allows developers to extend Bootstrap's functionality and override its SCSS variables to create customized styles.
 But since we will not use SCSS in our project and keep the bootstrap base style, we will include the compiled JS and CSS source files.
 How to do it:
