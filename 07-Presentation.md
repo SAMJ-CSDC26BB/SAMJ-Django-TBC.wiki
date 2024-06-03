@@ -44,13 +44,15 @@ current version
     - Project Management, Documentation
 - Markus
     - Backend
-    - REST Web Service
-        - API
+    - providing REST Web Service
+    - consuming REST Web Service
     - Logging
 - Jonathan
+    - Business Logic
+    - PBX Side
     - Destination Management
     - Timebased Calling View
-
+    - Backend support
 #### What has changed during the project?
 
 #### What is your biggest challenge regarding the project?
