@@ -59,3 +59,4 @@ current version
 
 - Time Management
 - Get to Know Django
+- diffrent environments (3 OS) python module mgmt
