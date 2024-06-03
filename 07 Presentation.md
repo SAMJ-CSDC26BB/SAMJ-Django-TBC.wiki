@@ -6,8 +6,8 @@
 
 #### Slido
 
-
 ### Questions & Scenario for Presentation
+
 The project does not have to be finished. We are investors and you want to sell us your project.
 
 #### What is the name of your project?
@@ -33,17 +33,20 @@ current version
 #### Which team members are responsible for which tasks?
 
 - Sergiu
-    - Home Page
-    - DB und Django Setup
-      - User Management
+    - Home Page - FE
+    - DB und Django Setup - BE
+        - User Management
 - Andi
-    - Authentication
+    - Authentication BE/FE
         - Login/Logout
-        - Signup for Users,
-    - Django Setup
+        - Signup for Users
+    - Django Setup - BE
     - Project Management, Documentation
 - Markus
-    - ???
+    - Backend
+    - REST Web Service
+        - API
+    - Logging
 - Jonathan
     - Destination Management
     - Timebased Calling View
